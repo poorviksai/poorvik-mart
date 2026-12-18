@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F1F5F9"/>
+  <ellipse cx="400" cy="510" rx="205" ry="22" fill="#CBD5E1" fill-opacity="0.55"/>
+  <!-- Dumbbell / Kettlebell + Hydration Flask -->
+  <path d="M270 215C270 165 310 130 355 130C400 130 440 165 440 215V245H402V215C402 186 382 166 355 166C328 166 308 186 308 215V245H270V215Z" fill="#0F172A"/>
+  <circle cx="355" cy="355" r="130" fill="#0F172A"/>
+  <circle cx="355" cy="355" r="95" fill="#1E293B"/>
+  <rect x="315" y="344" width="80" height="22" rx="11" fill="#F97316"/>
+  <!-- Sport Hydration Bottle -->
+  <rect x="505" y="210" width="95" height="270" rx="26" fill="#EA580C"/>
+  <rect x="525" y="165" width="55" height="45" rx="8" fill="#0F172A"/>
+  <rect x="515" y="280" width="75" height="12" fill="#FFFFFF" fill-opacity="0.85"/>
+</svg>

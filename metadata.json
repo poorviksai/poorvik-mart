@@ -1,0 +1,6 @@
+{
+  "name": "POORVIK MART",
+  "description": "POORVIK MART — Your Shopping, Your Choice. Full-stack online shopping marketplace with curated electronics, fashion, groceries, home appliances, checkout, and store administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
